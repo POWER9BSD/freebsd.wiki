@@ -1,8 +1,10 @@
 # **POWER9BSD** Project set up bring powerpc64 to feature & performance parity with amd64
 
-## Desired features 
+## Required features 
+### Completed:
 - ifunc support - **DONE**
 - radix mmu pmap  -- **DONE**
+### In progress:
 - superpages - **WIP** (mattmacy)
 - clang7 support - **WIP** (bdragon28)
 - `EARLY_AP_STARTUP` - WIP (bdragon28)
