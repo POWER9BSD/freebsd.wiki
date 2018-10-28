@@ -15,6 +15,8 @@
 - NUMA (markj?)
 - NMI semantics
 - TLS
+- bhyve support
 - Mtrace support (commuter support)
 - BGE iflib (netmap & performance) -- needed for pfSense
 - kexec support
+- XIVE support
