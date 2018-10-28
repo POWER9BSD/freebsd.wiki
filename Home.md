@@ -15,6 +15,7 @@
   - Want to add better adaptive backoff
 
 ### Near term:
+- dtrace
 - LE support
 - LKPI for graphics
 - NUMA (markj?)
