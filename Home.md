@@ -1,4 +1,4 @@
-# Project set up bring powerpc64 to feature & performance parity with amd64
+# **POWER9BSD** Project set up bring powerpc64 to feature & performance parity with amd64
 
 ## Desired features 
 - ifunc support - **DONE**
@@ -11,10 +11,15 @@
 - Lock optimization - WIP (mattmacy)
   - Want to add better adaptive backoff
 
-- stabilize MSIX with newer compilers
+### Near term:
+- LE support
+- LKPI for graphics
 - NUMA (markj?)
 - NMI semantics
 - TLS
+
+### unscheduled - but planned:
+- optimize PWC invalidation vs flush
 - bhyve support
 - Mtrace support (commuter support)
 - BGE iflib (netmap & performance) -- needed for pfSense
