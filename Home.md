@@ -10,6 +10,7 @@
 - `EARLY_AP_STARTUP` - WIP (bdragon28)
 - kernel minidump - WIP (mattmacy)
 - PMC - WIP (mattmacy)
+   - needs NMI semantics
 - Lock optimization - WIP (mattmacy)
   - Want to add better adaptive backoff
 
@@ -17,7 +18,6 @@
 - LE support
 - LKPI for graphics
 - NUMA (markj?)
-- NMI semantics
 - TLS
 
 ### unscheduled - but planned:
