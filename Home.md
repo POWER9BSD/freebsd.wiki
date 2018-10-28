@@ -17,3 +17,4 @@
 - TLS
 - Mtrace support (commuter support)
 - BGE iflib (netmap & performance) -- needed for pfSense
+- kexec support
