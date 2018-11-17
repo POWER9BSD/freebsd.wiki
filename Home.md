@@ -4,6 +4,8 @@
 ### Completed:
 - ifunc support - **DONE**
 - radix mmu pmap  -- **DONE**
+-  LKPI for graphics **DONE**
+- NUMA **DONE**
 ### In progress:
 - superpages - **WIP** (mattmacy)
 - clang7 support - **WIP** (bdragon28)
@@ -17,8 +19,6 @@
 ### Near term:
 - dtrace
 - LE support
-- LKPI for graphics
-- NUMA (markj?)
 - TLS
 
 ### unscheduled - but planned:
